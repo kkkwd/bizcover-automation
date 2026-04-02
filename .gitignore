@@ -1,0 +1,20 @@
+# macos file
+.DS_Store
+
+# node modules
+node_modules/
+
+# output
+output/
+
+# local input data (may contain sensitive client information)
+data/*.xlsx
+
+# local debug screenshots
+screenshots/
+
+# logs
+*.log
+
+# github instructions
+.github/
